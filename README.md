@@ -122,6 +122,13 @@ DevOrbit provides an end-to-end development workflow where developers can:
 ![DevOrbit Login](assets/Execution-metric-18.png)
 
 
+### Agent architecture and responsibilities
+DevOrbit uses a modular, multi-agent architecture where each agent has a clearly defined responsibility, dedicated toolset, and permission level. The Supervisor Agent coordinates workflows and delegates tasks to specialized agents for Jira operations, code understanding, development, testing and review, Git delivery, integrations, knowledge management, and scheduling.
+
+Each agent operates with controlled permissions (Read-only or Controlled), ensuring secure execution, approval-based modifications, and clear separation of responsibilities across the development lifecycle.
+![DevOrbit Login](assets/Agents.png)
+
+
 
 
 
