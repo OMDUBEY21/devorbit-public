@@ -12,9 +12,10 @@ Stack: Python, FastAPI, LangGraph, Anthropic API, PostgreSQL, Redis, Celery, Doc
 # 1. Login and the idea
 DevOrbit, an AI-native command center for developers. One conversation replaces the daily switching between Jira, GitLab, SonarQube, Confluence and the terminal. It's multi-user: each developer connects their own accounts and everything runs as them.
 
-<img width="1916" height="1072" alt="Screenshot 2026-12-06 144752" src="https://github.com/user-attachments/assets/85647ad5-2db7-4bde-8ada-64a0e0d7bf8f" />
+<img width="1916" height="1072" alt="Screenshot 2026-12-06 144752" src="https://github.com/user-attachments/assets/50961a7e-7b50-42bb-9167-8f9eed22a67b" />
 
-<img width="1908" height="1079" alt="image" src="https://github.com/user-attachments/assets/e0989b89-07ca-430b-a7dd-17234bd6784e" />
+<img width="1908" height="1079" alt="02 dev" src="https://github.com/user-attachments/assets/3a22e973-788d-40df-923d-d963456161e0" />
+
 
 # 2. Dashboard overview
 **Screenshot 1: Results and Health**
