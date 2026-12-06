@@ -12,10 +12,9 @@ Stack: Python, FastAPI, LangGraph, Anthropic API, PostgreSQL, Redis, Celery, Doc
 # 1. Login and the idea
 DevOrbit, an AI-native command center for developers. One conversation replaces the daily switching between Jira, GitLab, SonarQube, Confluence and the terminal. It's multi-user: each developer connects their own accounts and everything runs as them.
 
-<img width="1916" height="1072" alt="Screenshot 2026-12-06 144752" src="https://github.com/user-attachments/assets/50961a7e-7b50-42bb-9167-8f9eed22a67b" />
+![DevOrbit Login](assets/Loginpage-01.png)
 
-<img width="1908" height="1079" alt="02 dev" src="https://github.com/user-attachments/assets/3a22e973-788d-40df-923d-d963456161e0" />
-
+![DevOrbit Login](assets/landingPage-02.png)
 
 # 2. Dashboard overview
 **Screenshot 1: Results and Health**
@@ -30,8 +29,49 @@ DevOrbit, an AI-native command center for developers. One conversation replaces 
 
 - **Integration Health:** Jira, GitLab, SonarQube, and Confluence, each showing connection status, when it was last checked, and which account it uses.
 
-<img width="1915" height="1072" alt="image" src="https://github.com/user-attachments/assets/590ab924-b8d4-4f74-b690-56abfaca2ba3" />
+![DevOrbit Login](assets/Dashboard-03.png)
 
+**Screenshot 2: The Agents and the Audit Trail**
 
+- **Agent Activity:** Displays all nine specialist agents coordinated by the Supervisor: Supervisor, Jira, Code Understanding, Development, Testing & Review, Integration & Quality, Git & Delivery, Knowledge, and Scheduler. Each agent shows its latest status, last execution time, duration, and successful or failed run counts. For example, the Supervisor successfully routed 183 requests, with 4 failures.
 
+- **Recent Activity:** Provides a timestamped audit trail of actions performed on your behalf, including *Implemented MAPS-3892 in OML*, *Logged 4h on MAPS-3815*, *Opened !56 in OML*, *Committed feature/MAPS-3891…*, and *Moved MAPS-3815 to Delivered*. Every action is recorded with its timestamp, providing visibility into what happened and when.
+  
+![DevOrbit Login](assets/Dashboard-04.png)
 
+# 3. Integrations
+Bring your own tokens. Jira, GitLab, SonarQube and Confluence connect with each user's own personal access token. Tokens are stored encrypted, and nothing is shared between users. Repositories map to Jira projects, GitLab projects and test commands.
+![DevOrbit Login](assets/Integration-menu-05.png)
+
+# 4. DevOrbit Chat - From natural-language requests to autonomous engineering workflows.
+The Chat interface is the central interaction hub of DevOrbit, where developers can manage their engineering workflows through natural-language conversations instead of switching between multiple tools.
+![DevOrbit Login](assets/Chat-menu-06.png)
+
+# 5 Plain English to live Jira data
+Plain English in, live data out. The Supervisor turned this into a Jira query and the Jira agent ran it. The timeline shows which agent ran each step and how long it took. Read-only requests like this need no approval.
+
+Here, the Jira agent processes the request to fetch high-priority tickets.
+![DevOrbit Login](assets/first-Chat-07.png)
+
+- Live Execution Tracking: Monitor the workflow in real time, including agent activity, execution status, and processing duration.
+- Approval-Free Read Operations: Read-only requests, such as fetching Jira tickets, execute without requiring manual approval.
+![DevOrbit Login](assets/first-Chat-08.png)
+
+# 6. Ticket plus code: the AI-native moment
+
+- **Understand:** Click the **Understand** button to get an AI-powered explanation of the selected Jira ticket, helping developers quickly understand its requirements, context and implementation details directly within DevOrbit. Certain ticket descriptions and confidential information have been intentionally blurred to protect business data.
+- Here DevOrbit reads the Jira ticket, then Claude Code explores the actual repository and drafts an implementation plan that names the real files to change.
+![DevOrbit Login](assets/first-Chat-09.png)
+
+# 7. Answers across tools
+One question, three systems. The answer combines git history, Jira and GitLab: the commit, the ticket and the merge request, including the branch it targeted. This usually takes a developer many minutes by hand.
+![DevOrbit Login](assets/first-Chat-10.png)
+
+🔒 **Confidentiality Notice:** Detailed Git history, commit information, ticket descriptions, merge request contents, and implementation logs have been intentionally blurred to protect confidential project and business information. Key section headings and workflow highlights remain visible for demonstration purposes.
+
+# 8. Human approval on every write
+DevOrbit generates Jira comments based on natural-language instructions and presents them for review before publishing. Users can refine the proposed comment through additional prompts, modify the assignee, and use Revise Comment to update the draft. Once satisfied, they can click Approve to publish it to Jira. Sensitive implementation details and merge request links are blurred in this screenshot for confidentiality.
+![DevOrbit Login](assets/first-Chat-11.png)
+
+- **Merge Verification & Jira Updates:** DevOrbit verifies successful GitLab merges into the develop branch, checks pipeline status, and prepares the corresponding Jira updates. Once verified, it can post the update to the linked Jira ticket, keeping development and delivery activities synchronized.
+![DevOrbit Login](assets/first-Chat-12.png)
