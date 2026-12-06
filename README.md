@@ -75,3 +75,22 @@ DevOrbit generates Jira comments based on natural-language instructions and pres
 
 - **Merge Verification & Jira Updates:** DevOrbit verifies successful GitLab merges into the develop branch, checks pipeline status, and prepares the corresponding Jira updates. Once verified, it can post the update to the linked Jira ticket, keeping development and delivery activities synchronized.
 ![DevOrbit Login](assets/first-Chat-12.png)
+
+# 9. Code Review, Testing & Controlled Delivery
+
+**Implement, validate, review, and deliver — all from one place.**
+
+DevOrbit provides an end-to-end development workflow where developers can:
+
+- **Review Changes:** Inspect actual Git diffs, modified files, execution logs, and findings from the Testing & Review Agent through the Review Workspace.
+- **Test & Validate:** Run tests, identify failures, perform bounded debugging, and review code quality findings, including SonarQube quality checks where configured.
+- **Controlled Git Operations:** Approve or reject changes, commit selected files with an editable commit message, and push branches.
+- **Merge Request Creation:** Create merge requests with configurable target branches, assignees, reviewers, and labels.
+- **Integrated Workspace:** Access GitLab merge requests and pipeline logs, Jira tickets, Confluence knowledge search, and SonarQube quality information.
+
+**Developer control remains central:** No changes are committed or pushed without the required approval, and DevOrbit never automatically merges a merge request. Developers can also commit changes made directly in their own IDE through the Local Workspace.
+
+![DevOrbit Login](assets/first-Chat-13.png)
+
+
+
