@@ -92,5 +92,37 @@ DevOrbit provides an end-to-end development workflow where developers can:
 
 ![DevOrbit Login](assets/first-Chat-13.png)
 
+# 10. Chat-based scheduling and automation
+
+**Automate your development workflow through conversation.** Schedule developer tasks directly from chat using natural language, whether for immediate execution, a specific future date and time, recurring schedules, or conditional triggers. This goes beyond worklog entries—you can schedule Jira comments and ticket updates, worklogs, Git commits, pushes, merge request creation, and other supported Jira, GitLab, and Confluence operations. Approve the scheduled action once, and DevOrbit executes it automatically at the configured time using Celery Beat, with execution results and notifications. All scheduled tasks are centrally listed in the **Schedules** menu, where you can view, pause, reschedule, or cancel them.
+
+![DevOrbit Login](assets/Scheduler-14.png)
+
+![DevOrbit Login](assets/Scheduler-15.png)
+
+# 11. Execution traces and monitoring
+
+**Complete visibility into every execution.** Track all DevOrbit workflows from a centralized execution history. Filter executions by Jira key, agent, status (Success, Failed, Running, Awaiting Approval, or Cancelled), and date range. Search specific requests and view execution IDs, associated tickets, repositories, active or last agent, execution duration, and timestamps. Each execution provides traceability into the multi-agent workflow, making it easy to monitor progress, investigate failures, and understand exactly what happened at every stage without anything running in a black box.
+
+![DevOrbit Login](assets/Execution-16.png)
+
+# 14. Execution Metrics, Cost & Reliability
+
+**Complete visibility into AI performance, cost, and operational efficiency.** DevOrbit provides a centralized analytics dashboard to monitor the entire multi-agent execution lifecycle.
+
+- **Execution Performance:** Track task completion rate, successful implementation rate, test pass rate, first-time test success, and tool-call failure rate.
+- **Claude API Cost & Token Analytics:** Monitor estimated Claude API costs, daily spending trends, average cost per execution, input/output token consumption, and cached tokens. View cost breakdowns by agent, execution, and purpose to identify where resources are being consumed.
+- **Agent-wise Latency:** Measure average, P50, P95, and maximum execution time across individual agents to identify performance bottlenecks.
+- **Tool Calls & Retries:** Monitor total tool calls, failed calls, retried steps, and additional attempts to evaluate reliability.
+- **Implementation Funnel:** Track code changes, tests passed, developer approvals, merge requests opened, and verified merges, along with completion rates across different request types.
+- **Failure Analysis:** Identify recurring execution failures, group similar errors, and understand the reasons behind unsuccessful workflows.
+
+**Purpose:** To make AI development measurable through token economics, Claude API cost estimation, agent performance, execution reliability, and end-to-end delivery metrics.
+![DevOrbit Login](assets/Execution-metric-17.png)
+![DevOrbit Login](assets/Execution-metric-18.png)
+
+
+
+
 
 
